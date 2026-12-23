@@ -1,3 +1,31 @@
+# Jenkins Learning App
+
+A React application used to practice build and test workflows, including Jest test reporting and Jenkins-oriented CI learning.
+
+## Getting started
+
+Install Node.js and npm, then run:
+
+```bash
+npm ci
+npm start
+```
+
+## Build and test
+
+```bash
+npm run build
+CI=true npm test -- --watch=false
+```
+
+The test script uses `jest-junit` to write reports to `test-results/junit.xml`. On Windows, set the `CI` environment variable using your shell's syntax.
+
+## Scope
+
+This is a learning project, not a production deployment. Review the repository's pipeline configuration before running Jenkins.
+
+## Create React App reference
+
 # Learn Jenkins App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
